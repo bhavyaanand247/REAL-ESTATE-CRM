@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Real Estate CRM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🏠 Real Estate CRM</h1>
+</header>
+
+<div class="container">
+
+  <!-- Lead Form -->
+
+  <div class="card">
+    <h2>Add Lead</h2>
+    <input id="name" placeholder="Name">
+    <input id="phone" placeholder="Phone">
+    <input id="budget" placeholder="Budget">
+
+```
+<select id="status">
+  <option>New</option>
+  <option>Contacted</option>
+  <option>Qualified</option>
+  <option>Closed</option>
+</select>
+
+<button onclick="addLead()">Add Lead</button>
+```
+
+  </div>
+
+  <!-- Property -->
+
+  <div class="card">
+    <h2>Add Property</h2>
+    <input id="location" placeholder="Location">
+    <input id="price" placeholder="Price">
+    <button onclick="addProperty()">Add Property</button>
+  </div>
+
+</div>
+
+<!-- Display -->
+
+<div class="display">
+
+  <div>
+    <h2>Leads</h2>
+    <ul id="leadList"></ul>
+  </div>
+
+  <div>
+    <h2>Properties</h2>
+    <ul id="propertyList"></ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
